@@ -59,7 +59,7 @@ For manual Compose use, set `JWT_SECRET` to at least 32 random bytes and run `do
 .\mvnw.cmd clean verify -Pcoverage --batch-mode
 ```
 
-Integration, concurrency, property, and Kafka failure tests require real Docker infrastructure. Unavailable infrastructure is a failed/unverified run, never a pass. CI runs the suite, builds images, emits SBOMs, and blocks actionable HIGH/CRITICAL Trivy findings while preserving raw scan results. Spring Boot 4.0.9 manages patched Spring Framework 7.0.10; no active vulnerability applicability exceptions remain. [Migration checks](https://github.com/pavann19/LedgerLine/actions/runs/40176097472) passed 55 Java tests, five policy tests, and both image gates. See [evidence boundaries](docs/EVIDENCE.md) for runtime results and historical release scope.
+Integration, concurrency, property, and Kafka failure tests require real Docker infrastructure. Unavailable infrastructure is a failed/unverified run, never a pass. CI runs the suite, builds images, emits SBOMs, and blocks actionable HIGH/CRITICAL Trivy findings while preserving raw scan results. Spring Boot 4.0.10 manages Spring Framework 7.0.11, with Kafka clients 4.2.2 and Tomcat 11.0.29 pinned above its BOM; no active vulnerability applicability exceptions remain. [Migration checks](https://github.com/pavann19/LedgerLine/actions/runs/40176097472) passed 55 Java tests, five policy tests, and both image gates. See [evidence boundaries](docs/EVIDENCE.md) for runtime results and historical release scope.
 
 ## Documentation
 
